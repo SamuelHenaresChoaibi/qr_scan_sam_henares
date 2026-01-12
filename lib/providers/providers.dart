@@ -1,0 +1,1 @@
+export 'package:qr_scan/providers/ui_provider.dart';
