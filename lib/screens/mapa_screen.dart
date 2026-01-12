@@ -72,9 +72,9 @@ class _MapaScreenState extends State<MapaScreen> {
         ],
       ),
       body: GoogleMap(
-        mapType: _currentMapType,           // ← ahora sí funciona
+        mapType: _currentMapType,      
         myLocationButtonEnabled: true,
-        myLocationEnabled: true,            // ← recomendado añadir
+        myLocationEnabled: true,         
         markers: markers,
         initialCameraPosition: puntoInicial,
         onMapCreated: (GoogleMapController controller) {
